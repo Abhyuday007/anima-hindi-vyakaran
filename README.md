@@ -25,7 +25,7 @@ Anima Hindi Vyakaran is a highly immersive, mobile-first web application designe
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/anima-hindi-vyakaran.git
+   git clone https://github.com/Abhyuday007/anima-hindi-vyakaran.git
    cd anima-hindi-vyakaran
    ```
 
