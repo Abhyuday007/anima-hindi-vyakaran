@@ -1,0 +1,115 @@
+:root {
+  /* Indian Maximalism Palette */
+  --color-maroon: #5A0E18;
+  /* Deep, rich red/maroon */
+  --color-gold: #DCA846;
+  /* Ornate Gold */
+  --color-emerald: #144533;
+  /* Deep Green */
+  --color-saffron: #D04F26;
+  /* Vibrant Orange/Red */
+
+  --bg-cream: #FDFBF7;
+  /* Soft paper/ivory background */
+  --bg-pattern: #F2EBE1;
+  /* Slightly darker cream for patterns */
+
+  --text-dark: #2A1713;
+  /* Very dark brown/black for text */
+  --text-light: #FDFBF7;
+  /* Light text on dark backgrounds */
+  --text-muted: #6B5547;
+  /* Earthy brown for secondary text */
+
+  --border-ornate: #DCA846;
+  /* Gold borders */
+
+  /* Typography */
+  --font-serif: 'Eczar', serif;
+  --font-sans: 'Outfit', sans-serif;
+
+  /* Layout */
+  --max-width: 650px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+
+  /* Heavy Mandala Background */
+  background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23DCA846' fill-opacity='0.15' fill-rule='evenodd'%3E%3Cpath d='M60 0c-33.137 0-60 26.863-60 60s26.863 60 60 60 60-26.863 60-60S93.137 0 60 0zm0 115c-30.376 0-55-24.624-55-55S29.624 5 60 5s55 24.624 55 55-24.624 55-55 55z'/%3E%3Cpath d='M60 20c-22.091 0-40 17.909-40 40s17.909 40 40 40 40-17.909 40-40-17.909-40-40-40zm0 75c-19.33 0-35-15.67-35-35S40.67 25 60 25s35 15.67 35 35-15.67 35-35 35z'/%3E%3Cpath d='M60 40c-11.046 0-20 8.954-20 20s8.954 20 20 20 20-8.954 20-20-8.954-20-20-20zm0 35c-8.284 0-15-6.716-15-15s6.716-15 15-15 15 6.716 15 15-6.716 15-15 15z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 150px 150px;
+}
+
+/* Base Layout */
+.app-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  background-color: var(--bg-cream);
+  /* Heavy shadows and borders for the container */
+  box-shadow: 0 0 80px rgba(90, 14, 24, 0.4), inset 0 0 40px rgba(220, 168, 70, 0.1);
+  border-left: 12px double var(--color-maroon);
+  border-right: 12px double var(--color-maroon);
+  padding-bottom: 40px;
+  overflow-x: hidden;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%235A0E18' fill-opacity='0.03' fill-rule='evenodd'%3E%3Cpath d='M30 0c-16.568 0-30 13.431-30 30s13.431 30 30 30 30-13.431 30-30S46.568 0 30 0zm0 55c-13.807 0-25-11.193-25-25S16.193 5 30 5s25 11.193 25 25-11.193 25-25 25z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Typography Overrides */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-maroon);
+  letter-spacing: -0.01em;
+}
+
+p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+/* Interactive elements */
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Ornate elements */
+.ornate-border {
+  border: 2px solid var(--border-ornate);
+  border-radius: 4px;
+  position: relative;
+}
+
+.ornate-border::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  border: 1px solid rgba(220, 168, 70, 0.5);
+  /* Inner thin gold border */
+  border-radius: 2px;
+  pointer-events: none;
+}
